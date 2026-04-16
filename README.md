@@ -87,7 +87,3 @@ smiley-cat-bomb-skill/          (arthur-vr/smiley-cat-bomb-skill)
 ## Mengganti GIF
 
 Taruh berkas `.gif` apa pun di `smiley-cat-bomb/assets/` dan rujuk dengan flag `--gif`, atau ganti `smiley-cat-bomb.gif` langsung untuk jadi default baru.
-
-## Lisensi
-
-MIT.
